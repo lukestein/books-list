@@ -3922,5 +3922,14 @@
     "cover": "assets/covers/06ebd5c907cf13d4.jpg",
     "coverSource": "https://covers.openlibrary.org/b/id/12622062-M.jpg?default=false",
     "coverWork": "https://openlibrary.org/works/OL69612W"
+  },
+  {
+    "id": "a0897067592ad0c2",
+    "title": "Land",
+    "author": "Maggie O'Farrell",
+    "summary": "",
+    "readingNow": true,
+    "cover": "assets/covers/a0897067592ad0c2.png",
+    "coverSource": "User-provided cover image; original upstream image source unknown"
   }
 ]
