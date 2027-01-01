@@ -3911,6 +3911,15 @@
     "coverSource": "User-provided cover image; original upstream image source unknown"
   },
   {
+    "id": "86c83fcb9fffef9a",
+    "title": "Ametora: How Japan Saved American Style",
+    "author": "W. David Marx",
+    "summary": "A history of how Japanese designers and entrepreneurs adopted and reinvented American menswear, from Ivy League style to denim, and in turn reshaped American fashion.",
+    "cover": "assets/covers/86c83fcb9fffef9a.jpg",
+    "coverSource": "Calibre library, book 613, cover.jpg",
+    "coverWork": "urn:uuid:52ebd384-d567-47bf-b602-6f32481a7939"
+  },
+  {
     "id": "28d7f07262852230",
     "title": "The Science of Second Chances",
     "author": "Jennifer Doleac",
